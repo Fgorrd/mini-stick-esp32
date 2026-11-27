@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pio/
+.pioenvs/
+.vscode/
+*.blend1
+.DS_Store
+Thumbs.db
